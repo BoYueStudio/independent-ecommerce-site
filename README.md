@@ -85,22 +85,22 @@
 
 ### 📸 移动端页面展示
 #### 1. 移动端首页
-![shouye](/mobile/shouye.jpg =300x)
+![shouye](/mobile/shouye.jpg )
 > 精简轮播图 + 核心分类入口，快速触达目标商品
 
 
 #### 2. 商品分类页
-![fenlei](/mobile/fenlei.jpg =300x)
+![fenlei](/mobile/fenlei.jpg )
 > 折叠式分类导航，高效利用手机屏幕空间
 
 
 #### 3. 商品列表页
-![chanpin-list](/mobile/chanpin-list.jpg =300x)
+![chanpin-list](/mobile/chanpin-list.jpg )
 > 卡片式布局 + 下拉加载，浏览商品更高效
 
 
 #### 4. 商品详情页
-![chanpin-detail](/mobile/chanpin-detail.jpg =300x)
+![chanpin-detail](/mobile/chanpin-detail.jpg )
 > 竖屏优化的详情展示，信息分层清晰（含参数、描述、评价）
 
 
@@ -108,7 +108,6 @@
 ![all](/mobile/all.jpg )
 > 移动端从首页到详情的完整流程展示
 
-<img src="/mobile/all.jpg" width="300" alt="shouye">
 
 ## 🌟 项目亮点
 ✅ **全配置化**：网址菜单、产品分类、商品信息、社媒渠道均可灵活配置
