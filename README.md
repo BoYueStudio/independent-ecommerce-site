@@ -26,10 +26,14 @@ the menu of website addresses, product categories, product information, and soci
 - **品牌故事页**
   ![brandstory](brandstory.png)
   > 展示品牌理念与发展历程的页面
+- **热销列表页**
+  ![fulist](fulist.png)
+  > 全量数据的列表展示
 - **分类页**
   ![cat](cat.png)
   ![cat2](cat2.png)
   > 商品/内容分类展示页面
+
 
 ---
 
@@ -49,9 +53,6 @@ the menu of website addresses, product categories, product information, and soci
 - **页脚**
   ![footer](footer.png)
   > 页面底部导航与版权信息
-- **完整列表页**
-  ![fulist](fulist.png)
-  > 全量数据的列表展示
 - **评价页**
   ![review](review.png)
   > 用户评价与反馈展示
@@ -65,51 +66,51 @@ the menu of website addresses, product categories, product information, and soci
 
 ### 📊 核心页面
 - **仪表盘**
-  ![yibiao](yibiao.png)
+  ![yibiao](/manager/yibiao.png)
   > 系统概览与数据统计面板
 - **品牌新增页**
-  ![brand-add](brand-add.png)
+  ![brand-add](/manager/brand-add.png)
   > 品牌信息新增与编辑页面
 - **产品新增页**
-  ![chanpan-add](chanpan-add.png)
+  ![chanpan-add](/manager/chanpan-add.png)
   > 产品信息新增与编辑页面
 - **产品列表页**
-  ![chanpan](chanpan.png)
+  ![chanpan](/manager/chanpan.png)
   > 产品数据展示与管理列表
 - **产品详情页**
-  ![chanpin-view](chanpin-view.png)
+  ![chanpin-view](/manager/chanpin-view.png)
   > 单个产品的详细信息查看页
 
 ---
 
 ### 🗂️ 分类与轮播管理
 - **分类新增页**
-  ![fenlei-add](fenlei-add.png)
+  ![fenlei-add](/manager/fenlei-add.png)
   > 商品分类新增与编辑页面
 - **分类列表页**
-  ![fenlei](fenlei.png)
+  ![fenlei](/manager/fenlei.png)
   > 商品分类数据展示与管理列表
 - **轮播图新增页**
-  ![lunbo-add](lunbo-add.png)
+  ![lunbo-add](/manager/lunbo-add.png)
   > 轮播图新增与编辑页面
 - **轮播图列表页**
-  ![lunbo](lunbo.png)
+  ![lunbo](/manager/lunbo.png)
   > 轮播图数据展示与管理列表
 
 ---
 
 ### 🧩 辅助功能
 - **底部组件页**
-  ![foot1](foot1.png)
+  ![foot1](/manager/foot1.png)
   > 页面底部组件的配置与管理
 - **联系表单页**
-  ![lianxibiaodan](lianxibiaodan.png)
+  ![lianxibiaodan](/manager/lianxibiaodan.png)
   > 用户联系表单数据管理
 - **评价页**
-  ![pinpan](pinpan.png)
+  ![pinpan](/manager/pinpan.png)
   > 用户评价与反馈管理
 - **域名页**
-  ![dinyu](dinyu.png)
+  ![dinyu](/manager/dinyu.png)
   > 域名相关配置与管理
 
 
