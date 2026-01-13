@@ -6,6 +6,57 @@ the menu of website addresses, product categories, product information, and soci
 
 
 
+# 🖼️ 项目截图预览（美化版）
+
+## 🎨 用户浏览界面
+
+### 🌐 Web 端页面
+- **Web 页面 1**
+  ![web1](web1.png)
+- **Web 页面 2**
+  ![web2](web2.png)
+- **Web 页面 3**
+  ![web3](web3.png)
+  > 不同场景的 Web 端界面
+
+---
+
+
+### 📖 品牌与分类
+- **品牌故事页**
+  ![brandstory](brandstory.png)
+  > 展示品牌理念与发展历程的页面
+- **分类页**
+  ![cat](cat.png)
+  ![cat2](cat2.png)
+  > 商品/内容分类展示页面
+
+---
+
+### 📝 核心内容
+- **内容页**
+  ![contant](contant.png)
+  > 主要信息与内容展示区
+- **详情页**
+  ![detail](detail.png)
+  ![detail2](detail2.png)
+  ![detail3](detail3.png)
+  > 商品/文章的详细信息页面
+
+---
+
+### 🧩 辅助模块
+- **页脚**
+  ![footer](footer.png)
+  > 页面底部导航与版权信息
+- **完整列表页**
+  ![fulist](fulist.png)
+  > 全量数据的列表展示
+- **评价页**
+  ![review](review.png)
+  > 用户评价与反馈展示
+
+---
 
 
 
