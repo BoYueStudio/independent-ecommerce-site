@@ -1,6 +1,6 @@
 # 🐾 Pet-Smart 宠物跨境独立站
 > **外贸人友好的免费独立站方案**：支持菜单/商品/社媒全配置，小白也能快速搭建的宠物用品电商平台
-> **the menu of website addresses, product categories, product information, and social media methods can all be configured, and it's free and open（外贸人独立站，网址的菜单，产品种类，产品信息，社媒方式都可以配置，小白也可以上手，免费公开）
+> the menu of website addresses, product categories, product information, and social media methods can all be configured, and it's free and open（外贸人独立站，网址的菜单，产品种类，产品信息，社媒方式都可以配置，小白也可以上手，免费公开）
 
 
 ## 📸 项目界面预览
@@ -27,9 +27,9 @@
   > 按品类筛选商品
 
 #### 商品详情
-- **内容聚合页**
+- **Contact Us**
   ![contant](contant.png)
-  > 商品/资讯的核心信息区
+  > 用户主动联系信息区
 - **商品详情页**
   ![detail](detail.png)
   ![detail2](detail2.png)
