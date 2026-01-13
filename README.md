@@ -105,7 +105,7 @@
 > 竖屏优化的详情展示，信息分层清晰（含参数、描述、评价）
 
 #### 5. 全页面整合效果（请单击查看长图）
-<img src="/mobile/all.jpg" width="600" height="340" alt="all">
+<img src="/mobile/all.jpg" width="320" height="600" alt="all">
 
 > 移动端从首页到详情的完整流程展示（请单击查看长图）
 
