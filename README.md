@@ -6,9 +6,9 @@ the menu of website addresses, product categories, product information, and soci
 
 
 
-# 🖼️ 项目截图预览（美化版）
+# 🖼️ 项目截图预览（用户浏览界面）
 
-## 🎨 用户浏览界面
+## 🎨 功能模块分组
 
 ### 🌐 Web 端页面
 - **Web 页面 1**
@@ -17,7 +17,7 @@ the menu of website addresses, product categories, product information, and soci
   ![web2](web2.png)
 - **Web 页面 3**
   ![web3](web3.png)
-  > 不同场景的 Web 端界面
+  > 轮播图的 Web 端界面
 
 ---
 
@@ -59,7 +59,58 @@ the menu of website addresses, product categories, product information, and soci
 ---
 
 
+# 🖼️ manager-web 管理后台截图预览（产品运营端）
 
+## 🎯 功能模块分组
+
+### 📊 核心页面
+- **仪表盘**
+  ![yibiao](yibiao.png)
+  > 系统概览与数据统计面板
+- **品牌新增页**
+  ![brand-add](brand-add.png)
+  > 品牌信息新增与编辑页面
+- **产品新增页**
+  ![chanpan-add](chanpan-add.png)
+  > 产品信息新增与编辑页面
+- **产品列表页**
+  ![chanpan](chanpan.png)
+  > 产品数据展示与管理列表
+- **产品详情页**
+  ![chanpin-view](chanpin-view.png)
+  > 单个产品的详细信息查看页
+
+---
+
+### 🗂️ 分类与轮播管理
+- **分类新增页**
+  ![fenlei-add](fenlei-add.png)
+  > 商品分类新增与编辑页面
+- **分类列表页**
+  ![fenlei](fenlei.png)
+  > 商品分类数据展示与管理列表
+- **轮播图新增页**
+  ![lunbo-add](lunbo-add.png)
+  > 轮播图新增与编辑页面
+- **轮播图列表页**
+  ![lunbo](lunbo.png)
+  > 轮播图数据展示与管理列表
+
+---
+
+### 🧩 辅助功能
+- **底部组件页**
+  ![foot1](foot1.png)
+  > 页面底部组件的配置与管理
+- **联系表单页**
+  ![lianxibiaodan](lianxibiaodan.png)
+  > 用户联系表单数据管理
+- **评价页**
+  ![pinpan](pinpan.png)
+  > 用户评价与反馈管理
+- **域名页**
+  ![dinyu](dinyu.png)
+  > 域名相关配置与管理
 
 
 
