@@ -1,170 +1,122 @@
-# Cross-border independent website（跨境出海独立站）
-
-#### 介绍
-the menu of website addresses, product categories, product information, and social media methods can all be configured, and it's free and open（外贸人独立站，网址的菜单，产品种类，产品信息，社媒方式都可以配置，小白也可以上手，免费公开）
-
+# 🐾 Pet-Smart 宠物跨境独立站
+> **外贸人友好的免费独立站方案**：支持菜单/商品/社媒全配置，小白也能快速搭建的宠物用品电商平台
+> **the menu of website addresses, product categories, product information, and social media methods can all be configured, and it's free and open（外贸人独立站，网址的菜单，产品种类，产品信息，社媒方式都可以配置，小白也可以上手，免费公开）
 
 
+## 📸 项目界面预览
+### 🌐 用户浏览端（PC浏览）
+> 面向消费者的购物界面
 
-# 🖼️ 项目截图预览（用户浏览界面）
-
-## 🎨 功能模块分组
-
-### 🌐 Web 端页面
-- **Web 页面 1**
+#### 核心页面
+- **首页轮播区**
   ![web1](web1.png)
-- **Web 页面 2**
   ![web2](web2.png)
-- **Web 页面 3**
   ![web3](web3.png)
-  > 轮播图的 Web 端界面
+  > 首页轮播图 + 核心导航区
 
----
-
-
-### 📖 品牌与分类
+#### 品牌与分类
 - **品牌故事页**
   ![brandstory](brandstory.png)
-  > 展示品牌理念与发展历程的页面
-- **热销列表页**
+  > 品牌理念与发展历程展示
+- **热销商品列表**
   ![fulist](fulist.png)
-  > 全量数据的列表展示
-- **分类页**
+  > 全量商品的分页展示
+- **商品分类页**
   ![cat](cat.png)
   ![cat2](cat2.png)
-  > 商品/内容分类展示页面
+  > 按品类筛选商品
 
-
----
-
-### 📝 核心内容
-- **内容页**
+#### 商品详情
+- **内容聚合页**
   ![contant](contant.png)
-  > 主要信息与内容展示区
-- **详情页**
+  > 商品/资讯的核心信息区
+- **商品详情页**
   ![detail](detail.png)
   ![detail2](detail2.png)
   ![detail3](detail3.png)
-  > 商品/文章的详细信息页面
+  > 商品参数、详情、评价的完整展示
 
----
-
-### 🧩 辅助模块
-- **页脚**
+#### 辅助模块
+- **页脚导航**
   ![footer](footer.png)
-  > 页面底部导航与版权信息
-- **评价页**
+  > 底部导航、版权、社媒入口
+- **用户评价区**
   ![review](review.png)
-  > 用户评价与反馈展示
-
----
+  > 消费者反馈与评分展示
 
 
-# 🖼️ manager-web 管理后台截图预览（产品运营端）
+### 🛠️ 运营管理端（manager-web）
+> 面向运营者的后台管理界面
 
-## 🎯 功能模块分组
-
-### 📊 核心页面
+#### 数据概览
 - **仪表盘**
   ![yibiao](/manager-web/yibiao.png)
-  > 系统概览与数据统计面板
-- **品牌新增页**
+  > 系统数据统计、功能快捷入口
+
+#### 内容管理
+- **品牌管理**
   ![brand-add](/manager-web/brand-add.png)
-  > 品牌信息新增与编辑页面
-- **产品新增页**
+  > 品牌信息新增/编辑
+- **产品管理**
   ![chanpan-add](/manager-web/chanpan-add.png)
-  > 产品信息新增与编辑页面
-- **产品列表页**
   ![chanpan](/manager-web/chanpan.png)
-  > 产品数据展示与管理列表
-- **产品详情页**
   ![chanpin-view](/manager-web/chanpin-view.png)
-  > 单个产品的详细信息查看页
+  > 产品新增/列表/详情管理
 
----
-
-### 🗂️ 分类与轮播管理
-- **分类新增页**
+#### 配置管理
+- **分类管理**
   ![fenlei-add](/manager-web/fenlei-add.png)
-  > 商品分类新增与编辑页面
-- **分类列表页**
   ![fenlei](/manager-web/fenlei.png)
-  > 商品分类数据展示与管理列表
-- **轮播图新增页**
+  > 商品分类的新增/维护
+- **轮播图管理**
   ![lunbo-add](/manager-web/lunbo-add.png)
-  > 轮播图新增与编辑页面
-- **轮播图列表页**
   ![lunbo](/manager-web/lunbo.png)
-  > 轮播图数据展示与管理列表
+  > 首页轮播图的配置
 
----
-
-### 🧩 辅助功能
-- **底部组件页**
+#### 辅助功能
+- **底部组件配置**
   ![foot1](/manager-web/foot1.png)
-  > 页面底部组件的配置与管理
-- **联系表单页**
+  > 页脚内容自定义
+- **表单/评价/订阅管理**
   ![lianxibiaodan](/manager-web/lianxibiaodan.png)
-  > 用户联系表单数据管理
-- **评价页**
   ![pinpan](/manager-web/pinpan.png)
-  > 用户评价与反馈管理
-- **订阅页**
   ![dinyu](/manager-web/dinyu.png)
-  > 用户订阅邮箱列表
+  > 用户表单、评价、订阅数据管理
 
+## 🌟 项目亮点
+✅ **全配置化**：网址菜单、产品分类、商品信息、社媒渠道均可灵活配置
+✅ **前后端分离**：后端接口服务 + 前端用户商城 + 运营管理后台
+✅ **技术轻量**：主流技术栈，部署成本低，易上手
+✅ **免费开源**：无商业限制，支持二次开发
 
-
-
-
-# ✨ Pet-Smart 宠物独立站（后端+前端）
-> 项目介绍：宠物用品电商独立站，包含后端接口服务 + PC用户浏览网站 + 运营管理后台，前后端分离架构
 
 ## 📂 项目仓库导航
-### 后端服务（统一接口中心）
-👉 [Pet-Smart-后端服务](https://gitee.com/你的账号/pet-smart-server)
-- 技术栈：SpringBoot 3.0 + Mybatis-Plus + MySQL8.0 
-- 说明：提供商品管理接口，包括用户浏览页网址，以及运营端管理页面接口、数据存储
-
-### 前端工程
-👉 [Pet-Smart-PC用户商城](https://gitee.com/你的账号/pet-smart-pc-web)
-- 技术栈：Vue3 + Vite + Element Plus
-- 说明：用户端购物页面，支持商品浏览
-
-👉 [Pet-Smart-运营管理后台](https://gitee.com/你的账号/pet-smart-admin-web)
-- 技术栈：Vue3 + Vite + Element Plus
-- 说明：运营端管理页面，负责商品上下架、菜单管理配置
+| 模块                | 仓库地址                                  | 技术栈                     | 说明                     |
+|---------------------|-------------------------------------------|----------------------------|--------------------------|
+| 后端服务            | [pet-smart-server](https://gitee.com/你的账号/pet-smart-server) | SpringBoot3 + Mybatis-Plus + MySQL8.0 | 接口中心、数据存储       |
+| PC用户商城          | [pet-smart-pc-web](https://gitee.com/你的账号/pet-smart-pc-web) | Vue3 + Vite + Element Plus | 消费者购物界面           |
+| 运营管理后台        | [pet-smart-admin-web](https://gitee.com/你的账号/pet-smart-admin-web) | Vue3 + Vite + Element Plus | 运营端管理界面           |
 
 
-#### 软件架构
-软件架构说明
+## 🚀 安装部署
+1. **后端服务**
+    - 克隆仓库：`git clone https://gitee.com/你的账号/pet-smart-server.git`
+    - 配置 `application.yml` 中的数据库信息
+    - 启动服务：`mvn spring-boot:run`
+
+2. **前端工程（PC商城/管理后台）**
+    - 克隆对应仓库，进入目录
+    - 安装依赖：`npm install`
+    - 本地启动：`npm run dev`
+    - 打包部署：`npm run build`
 
 
-#### 安装教程
-
-1.  xxxx
-2.  xxxx
-3.  xxxx
-
-#### 使用说明
-
-1.  xxxx
-2.  xxxx
-3.  xxxx
-
-#### 参与贡献
-
-1.  Fork 本仓库
-2.  新建 Feat_xxx 分支
-3.  提交代码
-4.  新建 Pull Request
+## 🤝 参与贡献
+1. Fork 本仓库
+2. 新建分支：`git checkout -b Feat/xxx功能`
+3. 提交代码：`git commit -m "feat: 新增xxx功能"`
+4. 发起 Pull Request
 
 
-#### 特技
-
-1.  使用 Readme\_XXX.md 来支持不同的语言，例如 Readme\_en.md, Readme\_zh.md
-2.  Gitee 官方博客 [blog.gitee.com](https://blog.gitee.com)
-3.  你可以 [https://gitee.com/explore](https://gitee.com/explore) 这个地址来了解 Gitee 上的优秀开源项目
-4.  [GVP](https://gitee.com/gvp) 全称是 Gitee 最有价值开源项目，是综合评定出的优秀开源项目
-5.  Gitee 官方提供的使用手册 [https://gitee.com/help](https://gitee.com/help)
-6.  Gitee 封面人物是一档用来展示 Gitee 会员风采的栏目 [https://gitee.com/gitee-stars/](https://gitee.com/gitee-stars/)
+## 📄 声明
+本项目为开源免费项目，可用于个人/商业场景，欢迎 Star 支持～
