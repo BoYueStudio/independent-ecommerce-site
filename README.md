@@ -66,51 +66,51 @@ the menu of website addresses, product categories, product information, and soci
 
 ### 📊 核心页面
 - **仪表盘**
-  ![yibiao](/manager/yibiao.png)
+  ![yibiao](/manager-web/yibiao.png)
   > 系统概览与数据统计面板
 - **品牌新增页**
-  ![brand-add](/manager/brand-add.png)
+  ![brand-add](/manager-web/brand-add.png)
   > 品牌信息新增与编辑页面
 - **产品新增页**
-  ![chanpan-add](/manager/chanpan-add.png)
+  ![chanpan-add](/manager-web/chanpan-add.png)
   > 产品信息新增与编辑页面
 - **产品列表页**
-  ![chanpan](/manager/chanpan.png)
+  ![chanpan](/manager-web/chanpan.png)
   > 产品数据展示与管理列表
 - **产品详情页**
-  ![chanpin-view](/manager/chanpin-view.png)
+  ![chanpin-view](/manager-web/chanpin-view.png)
   > 单个产品的详细信息查看页
 
 ---
 
 ### 🗂️ 分类与轮播管理
 - **分类新增页**
-  ![fenlei-add](/manager/fenlei-add.png)
+  ![fenlei-add](/manager-web/fenlei-add.png)
   > 商品分类新增与编辑页面
 - **分类列表页**
-  ![fenlei](/manager/fenlei.png)
+  ![fenlei](/manager-web/fenlei.png)
   > 商品分类数据展示与管理列表
 - **轮播图新增页**
-  ![lunbo-add](/manager/lunbo-add.png)
+  ![lunbo-add](/manager-web/lunbo-add.png)
   > 轮播图新增与编辑页面
 - **轮播图列表页**
-  ![lunbo](/manager/lunbo.png)
+  ![lunbo](/manager-web/lunbo.png)
   > 轮播图数据展示与管理列表
 
 ---
 
 ### 🧩 辅助功能
 - **底部组件页**
-  ![foot1](/manager/foot1.png)
+  ![foot1](/manager-web/foot1.png)
   > 页面底部组件的配置与管理
 - **联系表单页**
-  ![lianxibiaodan](/manager/lianxibiaodan.png)
+  ![lianxibiaodan](/manager-web/lianxibiaodan.png)
   > 用户联系表单数据管理
 - **评价页**
-  ![pinpan](/manager/pinpan.png)
+  ![pinpan](/manager-web/pinpan.png)
   > 用户评价与反馈管理
 - **域名页**
-  ![dinyu](/manager/dinyu.png)
+  ![dinyu](/manager-web/dinyu.png)
   > 域名相关配置与管理
 
 
