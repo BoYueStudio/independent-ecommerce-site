@@ -105,9 +105,10 @@
 
 
 #### 5. 全页面整合效果
-![all](/mobile/all.jpg =600x)
+![all](/mobile/all.jpg )
 > 移动端从首页到详情的完整流程展示
 
+<img src="/mobile/all.jpg" width="300" alt="shouye">
 
 ## 🌟 项目亮点
 ✅ **全配置化**：网址菜单、产品分类、商品信息、社媒渠道均可灵活配置
