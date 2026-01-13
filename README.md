@@ -109,9 +109,9 @@ the menu of website addresses, product categories, product information, and soci
 - **评价页**
   ![pinpan](/manager-web/pinpan.png)
   > 用户评价与反馈管理
-- **域名页**
+- **订阅页**
   ![dinyu](/manager-web/dinyu.png)
-  > 域名相关配置与管理
+  > 用户订阅邮箱列表
 
 
 
