@@ -10,9 +10,12 @@
 | 地区       | 预览链接                                  |
 |------------|-------------------------------------------|
 | 大陆地区   | http://139.196.76.209/petsmart/home       |
-| 欧美地区   | http://petsmart.publicvm.com              |
-| 欧美地区   | http://www.petsmart.abrdns.com            |
-| 欧美地区   | http://gan.petsmart.abrdns.com            |
+| 北美地区   | http://petsmart.publicvm.com              |
+| 欧洲地区   | http://www.petsmart.abrdns.com            |
+| 墨西哥地区   | http://gan.petsmart.abrdns.com          |
+| 东亚地区   | http://build.us.ci                        |
+| 伦敦地区   | http://trade.us.ci                        |
+| 日韩地区   | http://demumu.us.ci                       |
 
 > ⚠️ 注：大陆地区预览链接可能存在解析失败情况，建议尝试欧美地区链接或稍后重试
 
