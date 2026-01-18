@@ -39,39 +39,39 @@
 
 #### 核心页面
 - **首页轮播区**
-  ![web1](web1.png)
-  ![web2](web2.png)
-  ![web3](web3.png)
+  ![web1](/user-web/web1.png)
+  ![web2](/user-web/web2.png)
+  ![web3](/user-web/web3.png)
   > 首页轮播图 + 核心导航区
 
 #### 品牌与分类
 - **品牌故事页**
-  ![brandstory](brandstory.png)
+  ![brandstory](/user-web/brandstory.png)
   > 品牌理念与发展历程展示
 - **热销商品列表**
-  ![fulist](fulist.png)
+  ![fulist](/user-web/fulist.png)
   > 全量商品的分页展示
 - **商品分类页**
-  ![cat](cat.png)
-  ![cat2](cat2.png)
+  ![cat](/user-web/cat.png)
+  ![cat2](/user-web/cat2.png)
   > 按品类筛选商品
 
 #### 商品详情
 - **Contact Us**
-  ![contant](contant.png)
+  ![contant](/user-web/contant.png)
   > 用户主动联系信息区
 - **商品详情页**
-  ![detail](detail.png)
-  ![detail2](detail2.png)
-  ![detail3](detail3.png)
+  ![detail](/user-web/detail.png)
+  ![detail2](/user-web/detail2.png)
+  ![detail3](/user-web/detail3.png)
   > 商品参数、详情、评价的完整展示
 
 #### 辅助模块
 - **页脚导航**
-  ![footer](footer.png)
+  ![footer](/user-web/footer.png)
   > 底部导航、版权、社媒入口
 - **用户评价区**
-  ![review](review.png)
+  ![review](/user-web/review.png)
   > 消费者反馈与评分展示
 
 
